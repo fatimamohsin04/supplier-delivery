@@ -114,7 +114,7 @@ def main():
         + heads
         + "</tr></thead><tbody>"
         + body
-        + '</tbody></table></section><p>Open overdue orders stay in the denominator. Receipts after the cutoff cannot improve the historical snapshot. These figures describe the generated scenario, not actual suppliers.</p><img src="otif.png" alt="Synthetic order-level OTIF by supplier" style="width:100%;max-width:850px"></main><script>document.querySelector("select").addEventListener("change",e=>document.querySelectorAll("tbody tr").forEach(row=>row.hidden=e.target.value!=="all"&&row.dataset.supplier!==e.target.value));</script></html>',
+        + '</tbody></table></section><p>Open overdue orders stay in the denominator. Receipts after the cutoff cannot improve the historical snapshot. These figures describe the generated scenario.</p><img src="otif.png" alt="Synthetic order-level OTIF by supplier" style="width:100%;max-width:850px"></main><script>document.querySelector("select").addEventListener("change",e=>document.querySelectorAll("tbody tr").forEach(row=>row.hidden=e.target.value!=="all"&&row.dataset.supplier!==e.target.value));</script></html>',
         encoding="utf-8",
     )
     print(

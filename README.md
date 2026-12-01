@@ -2,7 +2,7 @@
 
 When do partial receipts count as an order delivered on time and in full?
 
-The generator uses seed 73. All suppliers, orders and receipts are fictional. It deliberately creates late and partial deliveries to exercise the reporting rules. This is a stress scenario, not a benchmark for Saudi suppliers. The observation cutoff is 31 March 2026.
+The generator uses seed 73. All suppliers, orders and receipts are fictional. It deliberately creates late and partial deliveries to exercise the reporting rules. The observation cutoff is 31 March 2026.
 
 An order becomes eligible when the last promised date among its non-cancelled lines is at or before the cutoff. Every eligible line must be received in full by its own promised date for the order to count as on time and in full (OTIF). A line is not complete at its first partial receipt. SQL running totals find the first date cumulative quantity reaches the order quantity. Receipts after the cutoff cannot close the historical snapshot.
 
@@ -34,4 +34,4 @@ Open `http://localhost:8000/outputs/dashboard.html`. The chart is included, so t
 - `explore.py`: pandas cross-check and matplotlib chart.
 - `test_analysis.py`: small examples for the important boundary cases.
 - `data/DICTIONARY.md`: fields and definitions.
-- `reports/findings.md`: results and interpretation limits.
+- `reports/findings.md`: results and interpretation.
